@@ -3,11 +3,22 @@ package com.training;
 public class User {
 
     // Attributes
+	//instance variable
     private String userId;
     private String userName;
     private String userEmail;
 
+    
+    //Constructors
+    public User( String userId, String userName, String userEmail) {
+    	this.userId = userId;
+    	this.userName = userName;
+    	this.userEmail = userEmail;
+    	}
+    
     // Getter for userId
+    // static variables
+    static String organizationName;
     public String getUserId() {
         return userId;
     }
