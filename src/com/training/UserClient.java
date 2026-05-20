@@ -5,8 +5,11 @@ import java.util.Scanner;
 public class UserClient {
 
     public static void main(String[] args) {
-
-        // Static object creation
+    	Admin admin = new Admin("Adm101","Anwar","bct@mail.com",true);
+		System.out.println(admin);      // Static object creation
+		
+		
+		
         User user1 = new User("A100", "Raunaq", "Raunaq@gmail.com");
         User user2 = new User("A200", "Iman", "iman@gmail.com");
 

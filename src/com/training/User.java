@@ -4,10 +4,14 @@ public class User {
 
     // Attributes
 	//instance variable
-    private String userId;
-    private String userName;
-    private String userEmail;
+	// we convert it to protected to do the inheritance
+    protected String userId;
+    protected String userName;
+    protected String userEmail;
 
+    public User() {
+    	System.out.println("User Constructor Called");
+    	}
     
     //Constructors
     public User( String userId, String userName, String userEmail) {
